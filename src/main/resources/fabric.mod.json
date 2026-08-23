@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "potpresets",
+	"version": "${version}",
+	"name": "Pot Presets",
+	"description": "Adds preset Decorated Pots to the Creative Inventory",
+	"authors": [
+		"ProctoredGames"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "CC0-1.0",
+	"icon": "assets/potpresets/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.proctoredgames.potpresets.PotPresets"
+		],
+		"client": [
+			"com.proctoredgames.potpresets.PotPresetsClient"
+		],
+		"fabric-datagen": [
+			"com.proctoredgames.potpresets.PotPresetsDataGenerator"
+		]
+	},
+	"mixins": [
+		"potpresets.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
